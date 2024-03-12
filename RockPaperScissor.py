@@ -1,3 +1,4 @@
+import utils.session
 import mediapipe as mp
 import random as r
 import cv2
